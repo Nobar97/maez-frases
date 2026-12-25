@@ -1,0 +1,542 @@
+{
+  "version": "2027.2-curated",
+  "destinataria": "Maez",
+  "nota": "Lote curado de frases únicas y no repetitivas por categoría. No se rellena con combinaciones mecánicas para alcanzar 500 por categoría.",
+  "categorias": {
+    "apoyo": [
+      {
+        "tipo": "famosa",
+        "autor": "Martin Luther King Jr.",
+        "texto": "No es necesario ver toda la escalera; solo da el primer paso."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Victor Hugo",
+        "texto": "Incluso la noche más oscura terminará y el sol saldrá."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Albert Camus",
+        "texto": "En medio del invierno, aprendí por fin que había en mí un verano invencible."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Sócrates",
+        "texto": "La caída no es un fracaso; el fracaso es quedarse donde caíste."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Mary Anne Radmacher",
+        "texto": "A veces la valentía es simplemente levantarse al día siguiente."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Robert Louis Stevenson",
+        "texto": "No juzgues cada día por la cosecha que recoges, sino por las semillas que plantas."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Ernest Hemingway",
+        "texto": "Somos más fuertes en los lugares donde hemos sido rotos."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Autor por confirmar",
+        "texto": "El dolor es temporal; la dignidad de haber resistido permanece."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Hoy no tienes que resolver tu vida entera; basta con terminar una sola cosa."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Que estés agotada no significa que estés fallando; significa que llevas tiempo sosteniendo mucho."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "A veces el mayor acto de amor propio es cerrar el cuaderno y tomar agua."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "No necesitas sentirte invencible para merecer un buen descanso."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si el nudo en el pecho pesa, baja el ritmo y haz lo mínimo indispensable."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Tu valor no se mide por cuántas casillas marcasterminadas hoy."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Un día gris es solo un capítulo, no el veredicto de tu historia."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Permítete dudar sin castigarte por ello."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Respirar profundo antes de responder ya es un avance real."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "No tienes que tener todas las respuestas esta noche."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Caminar despacio también es moverse en la dirección correcta."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si hoy solo lograste sobrevivir al horario, ya hiciste suficiente."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "La calma regresa cuando dejas de exigirte perfección instantánea."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Pedir ayuda o tomarte un respiro no te resta mérito."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Las tormentas cambian de forma; no te quedes atrapada en el pronóstico."
+      }
+    ],
+    "motivacion": [
+      {
+        "tipo": "famosa",
+        "autor": "Robert Collier",
+        "texto": "El éxito es la suma de pequeños esfuerzos repetidos día tras día."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Confucio",
+        "texto": "No importa lo lento que avances, siempre que no te detengas."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Jim Rohn",
+        "texto": "La disciplina es el puente entre las metas y los logros."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Theodore Roosevelt",
+        "texto": "Haz lo que puedas, con lo que tengas, donde estés."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Mark Twain",
+        "texto": "El secreto para salir adelante es empezar."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Benjamin Franklin",
+        "texto": "La energía y la persistencia conquistan todas las cosas."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Arthur Ashe",
+        "texto": "Empieza donde estás, usa lo que tienes y haz lo que puedas."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Eleanor Roosevelt",
+        "texto": "El futuro pertenece a quienes creen en la belleza de sus sueños."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Lo que hoy parece invisible es lo que mañana va a sostener tu nombre."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Un bloque honesto de concentración vale más que cinco horas fingiendo foco."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "No esperes a tener ganas; construye un ritual que arranque por ti."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Cada borrador feo es el precio normal de un trabajo que sí existe."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "La constancia sin espectáculo es la más difícil de imitar."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Hoy puedes elegir ser la versión que cumple su propia palabra."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Los cambios grandes rara vez avisan con trompetas; suelen verse como rutina."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Terminar algo imperfecto supera por mucho a perfeccionar una idea en el aire."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Tu ritmo propio es válido si está alineado con lo que quieres construir."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Un paso corto hoy evita tener que correr desesperada mañana."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Convierte la incomodidad del inicio en prueba de que estás saliendo del piloto automático."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "El cansancio pasa; el orgullo de haberlo intentado se queda."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "No subestimes el poder de volver a empezar un martes cualquiera."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "La claridad llega actuando, no esperando el momento mágico."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Haz que tu yo de dentro de seis meses tenga motivos para agradecértelo."
+      }
+    ],
+    "estudio_y_stream": [
+      {
+        "tipo": "famosa",
+        "autor": "Benjamin Franklin",
+        "texto": "Dime y lo olvido, enséñame y lo recuerdo, involúcrame y lo aprendo."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Nelson Mandela",
+        "texto": "La educación es el arma más poderosa que puedes usar para cambiar el mundo."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Carl Sagan",
+        "texto": "Saber cómo pensar empodera más que acumular datos sin rumbo."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Erich Fromm",
+        "texto": "La creatividad requiere tener el valor de soltar las certezas."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Carl Rogers",
+        "texto": "El arte de comunicar empieza por escuchar de verdad."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si el chat está encendido pero tu cabeza pide pizarra, prioriza la clase y avisa."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Un resumen hecho con tus palabras vale el doble que subrayar todo con resaltador."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "La mejor transición no es un efecto de escena, es una pausa de diez minutos."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "No todos los directos tienen que ser épicos; algunos solo tienen que ser humanos."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Apunta esa duda antes de que se escape, aunque parezca básica."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "El micrófono muteado por un minuto para tomar aire también forma parte del oficio."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si el tema se atora, cámbialo de formato: dibújalo, explícalo en voz alta o léelo al revés."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "La comunidad real entiende cuando toca modo biblioteca."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Guarda el archivo con nombre decente antes de que el caos decida llamarse final_v2_REAL."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Estudiar con temporizador evita que el reloj se vuelva un monstruo."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Una buena iluminación y un vaso de agua cambian más el ánimo de lo que parece."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "No confundas estar ocupada en pestañas con estar avanzando en el temario."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si hoy el stream es corto, que sea sincero."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Releer tus propios apuntes de hace un mes te recuerda cuánto ya sabes."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "El silencio entre frases también comunica."
+      }
+    ],
+    "humor": [
+      {
+        "tipo": "famosa",
+        "autor": "Oscar Wilde",
+        "texto": "La mejor manera de librarse de la tentación es caer en ella."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Albert Einstein",
+        "texto": "Hay dos cosas infinitas: el universo y la estupidez humana; y no estoy seguro de la primera."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Mark Twain",
+        "texto": "Nunca dejes para mañana lo que puedas hacer pasado mañana."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Franklin P. Jones",
+        "texto": "La experiencia es algo maravilloso; te permite reconocer un error cada vez que lo cometes."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Autor anónimo",
+        "texto": "Trabajo bien bajo presión; el problema es que yo mismo la provoco."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Abrí el documento para estudiar y de pronto descubrí la historia completa de la tipografía."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Mi plan de productividad era impecable hasta que recordé que existía la nevera."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Prometí acostarme temprano; ahora estoy negociando con el techo."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "El café no resuelve mis problemas, pero al menos los acompaña con estilo."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Tengo tantas pestañas abiertas que mi navegador ya cobra alquiler."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Empecé a ordenar el escritorio para concentrarme y terminé arqueóloga de cables."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "La alarma sonó como una sugerencia filosófica que decidí ignorar."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Mi memoria RAM actual: 2% proyecto, 98% melodía de un comercial de 2012."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si la pereza fuera deporte olímpico, hoy habría roto récord de calentamiento."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Hice una lista de pendientes tan ambiciosa que me cansé de leerla."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "A veces el autocorrector tiene más confianza en mí que yo misma."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Decir 'solo cinco minutos más' es el género de ciencia ficción más popular."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "El Wi-Fi siempre detecta cuando tienes prisa."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Hoy mi nivel de foco es equivalente a un gato mirando una mosca."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Guardar cambios tres veces seguidas es mi forma de rezar."
+      }
+    ],
+    "carino": [
+      {
+        "tipo": "famosa",
+        "autor": "Confucio",
+        "texto": "Dondequiera que vayas, ve con todo tu corazón."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Antoine de Saint-Exupéry",
+        "texto": "Lo esencial es invisible a los ojos."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Autor por confirmar",
+        "texto": "El afecto verdadero se nota en los detalles pequeños y constantes."
+      },
+      {
+        "tipo": "famosa",
+        "autor": "Autor por confirmar",
+        "texto": "Cuidar a alguien también es recordar su nombre cuando está cansado."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Qué alivio que existas con esa mezcla tan tuya de risa y terquedad."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Se nota cuando pones corazón en lo que haces, incluso cuando nadie aplaude."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Ojalá hoy te toque un abrazo largo o al menos una noticia amable."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Gracias por hacer más llevaderos los días que venían torcidos."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Tu forma de estar presente importa más de lo que alcanzas a notar."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Que no se te olvide que eres querida fuera de la pantalla y dentro de ella."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Guardo en buen lugar tu paciencia en los momentos en que otros se apuran."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Qué bonito es coincidir con alguien que no necesita fingir para caer bien."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Te deseo una tarde tibia, sin prisas y con algo rico para tomar."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Siempre hay gente que celebra tu avance aunque no comente en cada publicación."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Cuidarte también es dejarte querer sin poner excusas."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Tu autenticidad es el mejor regalo que traes a cualquier sala."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Hoy te mando un pensamiento suave: vas bien, Maez."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Qué suerte tener referentes cercanos que siguen apostando por lo suyo."
+      },
+      {
+        "tipo": "original",
+        "autor": null,
+        "texto": "Si te cuesta creértelo hoy, préstame un momento la confianza."
+      }
+    ]
+  }
+}
